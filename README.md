@@ -105,7 +105,23 @@ The dashboard presents findings in four modules:
 - **Productivity Prediction** — classification performance and predictive insights.
 - **Digital Wellbeing / SDG 3** — wellbeing-related findings and their interpretation.
 
-Open `productivity_dashboard.pbix` in Power BI Desktop if the file is included. If prompted, update the data source paths to point to the corresponding local project files.
+Open `productivity_dashboard.pbix` in Power BI Desktop. If prompted, update the data source paths to point to the corresponding local project files.
+
+#### Executive Overview
+
+![Power BI Executive Overview](screenshots/powerbi-executive-overview.png)
+
+#### Behavioural Clusters
+
+![Power BI Behavioural Clusters](screenshots/powerbi-behavioural-clusters.png)
+
+#### Productivity Prediction
+
+![Power BI Productivity Prediction](screenshots/powerbi-productivity-prediction.png)
+
+#### Digital Wellbeing / SDG 3
+
+![Power BI Digital Wellbeing](screenshots/powerbi-digital-wellbeing.png)
 
 ### Streamlit Intelligent Decision Support System
 
@@ -117,9 +133,29 @@ The IDSS is an interactive prototype that provides:
 - What-if scenario analysis.
 - Downloadable results in CSV format.
 
+#### Real-Time Productivity Prediction
+
+![Streamlit Productivity Prediction](screenshots/streamlit-prediction.png)
+
+#### What-If Scenario Analysis
+
+![Streamlit What-If Analysis](screenshots/streamlit-what-if-analysis.png)
+
 ### Research Visualisations
 
 The `FYP Output/` folder contains exported research charts, including confusion matrices, productivity-level distributions, clustering evaluation plots, feature importance charts, model comparisons and robustness analysis.
+
+#### XGBoost Confusion Matrix
+
+![XGBoost Confusion Matrix](FYP%20Output/XGBoost%20Confusion%20Matrix.png)
+
+#### Feature Importance — Tuned XGBoost
+
+![Top 15 Feature Importance](FYP%20Output/Top%2015%20Feature%20Importance%20-%20Tuned%20XGBoost%20Model.png)
+
+#### Full-Feature vs Behaviour-Only Model Performance
+
+![Model Performance Comparison](FYP%20Output/Full%20Feature%20Model%20vs%20Behaviour-Only%20Model%20Performance.png)
 
 ## Technology Stack
 

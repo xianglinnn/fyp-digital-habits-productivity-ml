@@ -1,0 +1,38 @@
+Feature,Importance,Feature Category
+perceived_productivity_score,0.5618324,Perception / Productivity-Related
+job_satisfaction_score,0.17243409,Perception / Productivity-Related
+social_media_intensity_Low,0.012239126,Digital Behaviour
+uses_focus_apps,0.0119899055,Digital Behaviour
+age_group_Older Adult,0.010810707,Demographic / Profile
+gender_Other,0.01068715,Demographic / Profile
+job_type_IT,0.009987481,Demographic / Profile
+social_platform_preference_Twitter,0.009868534,Digital Behaviour
+job_type_Unemployed,0.009637654,Demographic / Profile
+social_platform_preference_Instagram,0.0090857595,Digital Behaviour
+screen_time_before_sleep,0.008591289,Digital Behaviour
+job_type_Finance,0.008486272,Demographic / Profile
+age,0.008422291,Demographic / Profile
+days_feeling_burnout_per_month,0.0083977645,Lifestyle / Well-being
+sleep_hours,0.008299681,Lifestyle / Well-being
+weekly_offline_hours,0.008207877,Lifestyle / Well-being
+digital_load_index,0.008183266,Digital Behaviour
+burnout_risk_Moderate,0.008106333,Lifestyle / Well-being
+social_platform_preference_TikTok,0.008092325,Digital Behaviour
+social_platform_preference_Telegram,0.008091002,Digital Behaviour
+number_of_notifications,0.007913134,Digital Behaviour
+gender_Male,0.0077406415,Demographic / Profile
+work_life_balance_score,0.007463522,Lifestyle / Well-being
+daily_social_media_time,0.007462315,Digital Behaviour
+work_hours_per_day,0.0071945186,Lifestyle / Well-being
+focus_support_score,0.007018461,Digital Behaviour
+job_type_Health,0.0069155684,Demographic / Profile
+breaks_during_work,0.00666664,Lifestyle / Well-being
+coffee_consumption_per_day,0.006522904,Lifestyle / Well-being
+stress_level,0.006424883,Lifestyle / Well-being
+social_media_intensity_Moderate,0.006165115,Digital Behaviour
+sleep_category_Normal,0.0057263724,Lifestyle / Well-being
+sleep_category_Insufficient,0.005124447,Lifestyle / Well-being
+has_digital_wellbeing_enabled,0.004574997,Digital Behaviour
+job_type_Student,0.0032969513,Demographic / Profile
+age_group_Young Adult,0.002338347,Demographic / Profile
+burnout_risk_Low,0.0,Lifestyle / Well-being

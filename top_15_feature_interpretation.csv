@@ -1,0 +1,16 @@
+Feature,Importance,Feature Category,Interpretation
+perceived_productivity_score,0.5618324,Perception / Productivity-Related,Users' self-perceived productivity is highly related to their actual productivity classification.
+job_satisfaction_score,0.17243409,Perception / Productivity-Related,Job or study satisfaction may influence productivity levels and reflects motivation or engagement.
+social_media_intensity_Low,0.012239126,Digital Behaviour,This feature contributes to productivity classification and may provide additional behavioural insight.
+uses_focus_apps,0.0119899055,Digital Behaviour,Focus apps may support attention management and reduce distractions.
+age_group_Older Adult,0.010810707,Demographic / Profile,This feature contributes to productivity classification and may provide additional behavioural insight.
+gender_Other,0.01068715,Demographic / Profile,This feature contributes to productivity classification and may provide additional behavioural insight.
+job_type_IT,0.009987481,Demographic / Profile,This feature contributes to productivity classification and may provide additional behavioural insight.
+social_platform_preference_Twitter,0.009868534,Digital Behaviour,This feature contributes to productivity classification and may provide additional behavioural insight.
+job_type_Unemployed,0.009637654,Demographic / Profile,This feature contributes to productivity classification and may provide additional behavioural insight.
+social_platform_preference_Instagram,0.0090857595,Digital Behaviour,This feature contributes to productivity classification and may provide additional behavioural insight.
+screen_time_before_sleep,0.008591289,Digital Behaviour,Screen usage before sleep may affect rest quality and next-day productivity.
+job_type_Finance,0.008486272,Demographic / Profile,This feature contributes to productivity classification and may provide additional behavioural insight.
+age,0.008422291,Demographic / Profile,This feature contributes to productivity classification and may provide additional behavioural insight.
+days_feeling_burnout_per_month,0.0083977645,Lifestyle / Well-being,More burnout days may indicate lower well-being and reduced productivity.
+sleep_hours,0.008299681,Lifestyle / Well-being,"Sleep duration may influence energy, focus, and productivity."
